@@ -1,0 +1,116 @@
+/* Default theme (EUR) */
+.converter {
+  --card-bg: #fff04d;
+  --on-card: #000;
+  --result-bg: #b8f5a0;
+  --on-result: #000;
+}
+
+/* USD — American navy + red */
+.converter[data-currency="USD"] {
+  --card-bg: #002868;
+  --on-card: #fff;
+  --result-bg: #bf0a30;
+  --on-result: #fff;
+}
+
+/* EUR — EU blue + gold */
+.converter[data-currency="EUR"] {
+  --card-bg: #003399;
+  --on-card: #fff;
+  --result-bg: #ffcc00;
+  --on-result: #000;
+}
+
+/* GBP — Union Jack red + blue */
+.converter[data-currency="GBP"] {
+  --card-bg: #cf142b;
+  --on-card: #fff;
+  --result-bg: #012169;
+  --on-result: #fff;
+}
+
+/* JPY — Japan white + crimson */
+.converter[data-currency="JPY"] {
+  --card-bg: #ffffff;
+  --on-card: #000;
+  --result-bg: #bc002d;
+  --on-result: #fff;
+}
+
+.converter {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 60px auto;
+  padding: 32px;
+  background: var(--card-bg);
+  border: 3px solid #000;
+  box-shadow: 6px 6px 0px #000;
+  font-family: 'Arial Black', Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+  color: var(--on-card);
+}
+
+.converter h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--on-card);
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 0 0 8px;
+}
+
+.converter hr {
+  width: 100%;
+  border: none;
+  border-top: 3px solid var(--on-card);
+  margin: 4px 0;
+}
+
+.converter label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--on-card);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.converter input[type="number"],
+.converter select {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+  background: #fff;
+  border: 3px solid #000;
+  box-shadow: 3px 3px 0px #000;
+  padding: 6px 10px;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: box-shadow 0.1s, transform 0.1s;
+}
+
+.converter input[type="number"]:focus,
+.converter select:focus {
+  box-shadow: 5px 5px 0px #000;
+  transform: translate(-1px, -1px);
+}
+
+.converter p {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--on-result);
+  background: var(--result-bg);
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0px #000;
+  padding: 10px 18px;
+  align-self: stretch;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
